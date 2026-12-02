@@ -33,7 +33,7 @@
       "Cloud"
     ],
     "status": "Active",
-    "last_updated": "2026-12-01T15:15:45.252093+00:00"
+    "last_updated": "2026-12-02T20:57:16.627038+00:00"
   },
   {
     "id": "hackerone-omarchy",
@@ -60,7 +60,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-01T15:15:45.874331+00:00"
+    "last_updated": "2026-12-02T20:57:17.437793+00:00"
   },
   {
     "id": "hackerone-common_codes",
@@ -87,7 +87,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-01T15:15:45.874365+00:00"
+    "last_updated": "2026-12-02T20:57:17.437827+00:00"
   },
   {
     "id": "hackerone-wolt",
@@ -114,7 +114,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-01T15:15:45.874376+00:00"
+    "last_updated": "2026-12-02T20:57:17.437836+00:00"
   },
   {
     "id": "hackerone-agoda-public",
@@ -141,6 +141,6 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-01T15:15:45.874385+00:00"
+    "last_updated": "2026-12-02T20:57:17.437846+00:00"
   }
 ]
