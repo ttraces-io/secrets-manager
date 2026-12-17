@@ -35,7 +35,7 @@
       "Hardware"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.932905+00:00"
+    "last_updated": "2026-12-17T05:18:03.429077+00:00"
   },
   {
     "id": "microsoft-msrc",
@@ -72,7 +72,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.932954+00:00"
+    "last_updated": "2026-12-17T05:18:03.429108+00:00"
   },
   {
     "id": "meta-whitehat",
@@ -107,7 +107,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.932965+00:00"
+    "last_updated": "2026-12-17T05:18:03.429118+00:00"
   },
   {
     "id": "apple-security-bounty",
@@ -143,7 +143,7 @@
       "Cloud"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.932973+00:00"
+    "last_updated": "2026-12-17T05:18:03.429125+00:00"
   },
   {
     "id": "github-bug-bounty",
@@ -179,7 +179,7 @@
       "Cloud"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.932988+00:00"
+    "last_updated": "2026-12-17T05:18:03.429132+00:00"
   },
   {
     "id": "ethereum-immunefi",
@@ -214,7 +214,7 @@
       "Cryptography"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.932999+00:00"
+    "last_updated": "2026-12-17T05:18:03.429140+00:00"
   },
   {
     "id": "cisa-vdp",
@@ -245,7 +245,7 @@
       "Infrastructure"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:49.933010+00:00"
+    "last_updated": "2026-12-17T05:18:03.429148+00:00"
   },
   {
     "id": "hackerone-omarchy",
@@ -272,7 +272,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:50.510846+00:00"
+    "last_updated": "2026-12-17T05:18:03.823052+00:00"
   },
   {
     "id": "hackerone-common_codes",
@@ -299,7 +299,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:50.510894+00:00"
+    "last_updated": "2026-12-17T05:18:03.823094+00:00"
   },
   {
     "id": "hackerone-wolt",
@@ -326,7 +326,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:50.510906+00:00"
+    "last_updated": "2026-12-17T05:18:03.823103+00:00"
   },
   {
     "id": "hackerone-agoda-public",
@@ -353,7 +353,7 @@
       "HackerOne"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:50.510912+00:00"
+    "last_updated": "2026-12-17T05:18:03.823109+00:00"
   },
   {
     "id": "sectxt-cloudflare-com",
@@ -380,7 +380,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:50.685192+00:00"
+    "last_updated": "2026-12-17T05:18:04.024144+00:00"
   },
   {
     "id": "sectxt-stripe-com",
@@ -407,7 +407,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:51.443955+00:00"
+    "last_updated": "2026-12-17T05:18:04.768538+00:00"
   },
   {
     "id": "sectxt-airbnb-com",
@@ -434,7 +434,7 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:51.727594+00:00"
+    "last_updated": "2026-12-17T05:18:05.246906+00:00"
   },
   {
     "id": "sectxt-gitlab-com",
@@ -461,6 +461,6 @@
       "Web"
     ],
     "status": "Active",
-    "last_updated": "2026-12-16T11:27:52.061713+00:00"
+    "last_updated": "2026-12-17T05:18:05.592036+00:00"
   }
 ]
